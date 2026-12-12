@@ -1,0 +1,11 @@
+format = 4
+id = "github.com/LiteLDev/minecraft"
+version = "1.26.70"
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
